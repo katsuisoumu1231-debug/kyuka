@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="休暇申請">
+<title>休暇申請</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  html, body { margin: 0; height: 100%; }
+  iframe { border: 0; width: 100%; height: 100%; display: block; }
+</style>
+</head>
+<body>
+<iframe id="app" title="休暇・休日出勤申請"></iframe>
+<script>
+// 次の行の '' の中に、Apps Script のウェブアプリのURL(末尾が /exec)を貼り付ける
+var APP_URL = 'ここにURLを貼る';
+document.getElementById('app').src = APP_URL;
+</script>
+</body>
+</html>
